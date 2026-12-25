@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check a missing website on Google Maps | Heimdall Field Guide</title>
+<meta name="description" content="A five-step guide for web designers to verify missing local business websites on Google Maps. Includes a bakery example, a decision guide and a printable worksheet.">
+<meta name="theme-color" content="#fcfbf7">
+<link rel="icon" href="heimdall.png">
+<style>
+:root{--ink:#241d2a;--paper:#fcfbf7;--pink:#bd005c;--fine:#dfdadb;--muted:#605965;--blush:#ffe8ef}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.wrap{width:min(1112px,90%);margin:auto}
+a{color:var(--pink);text-underline-offset:3px}
+a:hover{color:#79083e}
+button,select,textarea,input{font:inherit;color:inherit}
+button,select,label{cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:transparent;border:1px solid var(--ink);padding:10px 17px;border-radius:9px;font-weight:600;font-size:14px;min-height:44px}
+button:hover{background:var(--blush)}
+button svg{width:18px;height:18px}
+:focus-visible{outline:3px solid #b41569;outline-offset:4px}
+header,.brand,.head,.actions,footer{display:flex;align-items:center}
+header,.head,footer{justify-content:space-between;gap:12px}
+header{padding:22px 0;border-bottom:1px solid var(--fine)}
+.brand{font-size:22px;font-weight:750;letter-spacing:-.9px;gap:9px}
+.brand img{width:34px;height:34px;object-fit:contain}
+.brand span{border-left:1px solid #c9c1c6;padding-left:15px;margin-left:6px;color:var(--muted);font-size:15px;font-weight:500;letter-spacing:0}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:4%;padding:56px 0 52px}
+.kicker,.small{font:600 12px/1.5 ui-monospace,Menlo,monospace;letter-spacing:1.4px;text-transform:uppercase}
+.kicker{color:var(--pink);display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:24px;height:2px;background:currentColor}
+h1,h2,p,h3{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+h1{font-size:clamp(53px,6.25vw,82px);letter-spacing:-.059em;line-height:1.01;margin:20px 0 23px}
+h1 em{color:var(--pink)}
+.hero p{font-size:clamp(17px,1.45vw,20px);color:var(--muted);max-width:545px;line-height:1.5}
+.hero svg{width:100%;display:block}
+.grid{display:grid;grid-template-columns:minmax(0,1.26fr) minmax(335px,1fr);gap:7%;border-top:1px solid var(--ink);padding:44px 0 58px;align-items:start}
+h2{font-size:clamp(31px,3.1vw,41px);line-height:1.13;letter-spacing:-.046em}
+.small{font-size:11px;letter-spacing:.7px;color:var(--pink)}
+progress{margin:22px 0 10px;display:block;height:5px;width:100%;border:0;border-radius:4px;overflow:hidden;accent-color:var(--pink);background:#eae4e6}
+progress::-webkit-progress-bar{background:#eae4e6}
+progress::-webkit-progress-value{background:var(--pink)}
+progress::-moz-progress-bar{background:var(--pink)}
+.step{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--fine)}
+.step input{flex:none;width:22px;height:22px;accent-color:var(--pink);margin:3px 0;cursor:pointer}
+.step strong{display:block;font-size:18px;letter-spacing:-.4px;margin-bottom:4px;color:var(--ink)}
+.step span{color:var(--muted)}
+.step input:checked+span strong{color:var(--pink)}
+.example{padding:22px 0;font-size:15px}
+.example p{font:italic 21px/1.45 Georgia,serif;margin:9px 0}
+aside{background:#fff;border:1px solid #ded6da;border-radius:18px;padding:30px;box-shadow:0 5px 0 #eee8e6}
+aside h2{font-size:33px}
+.field{font-size:14px;font-weight:650;margin-top:19px;display:block;cursor:default}
+input[type=text],select,textarea{display:block;width:100%;padding:11px 12px;border:1px solid #bdb6bf;border-radius:8px;margin-top:6px;background:#fff;font-size:16px;line-height:1.4}
+textarea{resize:vertical}
+.advice{border-radius:9px;padding:16px;background:var(--blush);margin:16px 0 0;font-size:15px}
+.advice p{margin-top:6px}
+.actions{gap:10px;margin:20px 0 10px}
+.primary{background:var(--ink);color:white;flex:1}
+.primary:hover{background:#591338}
+.muted{color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--fine);padding:27px 0 40px;font-size:15px;color:var(--muted)}
+footer p{max-width:700px}
+footer a{font-weight:650}
+[hidden],.printonly{display:none}
+@media(max-width:860px){.grid{gap:4%}.hero{gap:1%}aside{padding:20px}}
+@media(max-width:735px){.hero,.grid{display:block}.hero{padding:34px 0 18px}.hero svg{width:min(90%,350px);margin:18px auto 0}.grid{padding:28px 0 34px}.brand span{display:none}.brand{font-size:20px}.brand img{width:28px;height:28px}header{padding:15px 0}h1{font-size:clamp(40px,12.5vw,64px);margin:15px 0 18px}.step{gap:12px;padding:16px 0}.step strong{font-size:17px}.example{margin-bottom:8px}footer{align-items:start;flex-direction:column}button{padding:9px 12px}.small{font-size:10px}}
+@media print{body{font:11pt/1.25 Arial;background:white}.wrap{width:100%}header{padding:4pt 0}button,.actions,.hero svg,progress,.muted,footer a:last-child.back,.example,.screenonly{display:none!important}.hero,.grid{display:block;padding:10pt 0}h1{font-size:25pt;margin:5pt 0}h1 br{display:none}.hero p{font-size:11pt;max-width:none}h2,aside h2{font-size:18pt}.step{padding:6pt 0}.step strong{font-size:11pt;margin:0}.step input{width:15px;height:15px}.field{margin:6pt 0 0}aside{margin-top:10pt;padding:10pt;break-inside:avoid;box-shadow:none}.printonly{display:block;white-space:pre-wrap;overflow-wrap:anywhere;min-height:22pt;border-bottom:1px solid #aaa;padding:3pt 0}.advice{padding:6pt 0;margin:5pt 0}footer{font-size:9pt;padding:4pt 0}footer p a:after{content:" (heimdall.life)"}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+<div class="brand"><img src="heimdall.png" width="34" height="34" alt="">Heimdall<span>Field guide</span></div>
+<button id="print" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M6 8V3h12v5M6 18H3V8h18v10h-3M6 14h12v7H6zM16 11h2"/></svg>Print guide</button>
+</header>
+<main>
+<section class="hero">
+<div><div class="kicker">Local business research</div>
+<h1>Is the website <br><em>really</em> missing?</h1>
+<p>A bakery has no website listed on Google Maps. Before you pitch a redesign, try one task on your phone. Can you order a birthday cake for Saturday?</p></div>
+<svg viewBox="0 0 460 302" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#d9bbc5"/></pattern>
+</defs>
+<rect x="12" y="9" width="437" height="284" rx="24" fill="url(#dots)"/>
+<ellipse cx="237" cy="264" rx="182" ry="15" fill="#eadfe0"/>
+<g stroke="#291e2b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M36 238Q-1 164 63 155T99 68Q82 10 204 37T349 42" fill="none" stroke-dasharray="5 9"/>
+<path d="M99 95h234l23 22v143H99Z" fill="#2e2131"/>
+<path d="M94 99h235v162H94z" fill="#ffe0e9"/>
+<rect x="86" y="66" width="251" height="47" rx="6" fill="#fffdf7"/>
+<text x="214" y="98" stroke="none" text-anchor="middle" fill="#291e2b" font-family="Georgia,serif" font-size="26" font-weight="bold" letter-spacing="6">BAKERY</text>
+<path d="M110 151h125v87H110zM250 151h61v110h-61z" fill="#fffdf7"/>
+<path d="M258 163h45v55h-45z" fill="#ffd5e4"/>
+<circle cx="263" cy="230" r="2" fill="#291e2b"/>
+<path d="M122 190l12-12m-12 25 21-21m127 12 19-19" stroke="#e2bacb" stroke-width="2"/>
+<path d="M103 237h139v8H103zM87 259h276v6H87z" fill="#fffdf7"/>
+<path d="M145 225h61m-31 0v11m-13 0h26" fill="none"/>
+<path d="M150 222v-20q0-6 6-6h39q6 0 6 6v20Z" fill="#ff95b9"/>
+<path d="M150 205q7 7 13 0 7 7 13 0 7 7 13 0 6 7 12 0v-5q0-6-6-6h-39q-6 0-6 6Z" fill="#fffdf7" stroke-width="2.5"/>
+<path d="M175 193v-10"/><path d="M175 181q-6-2 0-11 7 9 0 11" fill="#e80064" stroke-width="2"/>
+<path d="M89 110h246l21 35v3q0 17-18 17t-18-17q0 17-18 17t-18-17q0 17-18 17t-18-17q0 17-18 17t-18-17q0 17-18 17t-18-17q0 17-18 17t-18-17q0 17-18 17t-18-17q0 17-18 17t-18-17v-3Z" fill="#fffdf7"/>
+<path d="M89 110h31l-16 35v3q0 17-18 17t-18-17v-3ZM151 110h30l-5 35v3q0 17-18 17t-18-17v-3ZM212 110h31l5 35v3q0 17-18 17t-18-17v-3ZM274 110h30l16 35v3q0 17-18 17t-18-17v-3Z" fill="#ff619a"/>
+<path d="M68 145h288M58 265h338"/>
+<path d="M383 105q-37-40-37-61a37 37 0 0 1 74 0q0 21-37 61Z" fill="#ea1968"/>
+<circle cx="383" cy="44" r="14" fill="#fffdf7"/>
+<path d="M42 70v28M28 84h28m343 69v19m-9-10h18" stroke="#bd005c"/>
+<path d="M372 233q-34-28-11-33 9 0 14 23-4-37 11-34 11 2-3 37 18-29 28-15 4 9-25 23" fill="#ffa7c4"/>
+<path d="M359 231h39l-6 31h-27Z" fill="#fffdf7"/>
+</g></svg></section>
+<div class="grid">
+<section aria-labelledby="checklist"><div class="head"><h2 id="checklist">Five quick checks</h2><span class="small" id="count" role="status">0 of 5</span></div>
+<progress max="5" value="0" aria-label="Checks completed"></progress>
+<label class="step"><input type="checkbox"><span><strong>Search beyond Maps</strong>Try the business name with the street or neighborhood. Look for a standalone site, a booking page or an online store.</span></label>
+<label class="step"><input type="checkbox"><span><strong>Match the right branch</strong>Compare the street address and phone number across sources. A chain may have a different order page for each location.</span></label>
+<label class="step"><input type="checkbox"><span><strong>Follow a recent social link</strong>Check the business’s public social profiles. A bakery might link directly to a cake order form from its Instagram bio.</span></label>
+<label class="step"><input type="checkbox"><span><strong>Try one task on mobile</strong>See if you can find prices, choose a pickup date or start a booking. Stop before sending a form or placing an order.</span></label>
+<label class="step"><input type="checkbox"><span><strong>Record the evidence</strong>Note the page, the date and the exact step that worked or failed. If something broke, try another device before reporting it.</span></label>
+<div class="example"><div class="small">Example · A working order page</div>
+<p>“I found your cake order form on Instagram and could see Saturday pickup times. Could you add that link to Google Maps so customers can find it there too?”</p>
+<span class="muted">Only share observations you have checked yourself.</span></div>
+</section>
+<aside aria-labelledby="sheet"><h2 id="sheet">Field worksheet</h2>
+<label class="field" for="shop">Business and branch</label>
+<input id="shop" class="screenonly" type="text" autocomplete="off" placeholder="e.g. Maple Bakery, Delhi"><div class="printonly" id="shopPrint"></div>
+<label class="field" for="result">What did you find?</label>
+<select class="screenonly" id="result">
+<option value="0">Still checking</option>
+<option value="1">The website works</option>
+<option value="2">A working link is missing from Maps</option>
+<option value="3">A step on the site is broken</option>
+<option value="4">I couldn’t find an official website</option>
+<option value="5">The business identity is unclear</option>
+</select><div class="printonly" id="resultPrint"></div>
+<div class="advice" aria-live="polite"><div class="small">Suggested next step</div><p id="advice">Choose a task a customer would try. Check whether they can complete it using the links you found.</p></div>
+<label class="field" for="notes">Evidence and follow-up</label>
+<textarea id="notes" class="screenonly" rows="4" placeholder="Where did you look? What happened?"></textarea><div id="notesPrint" class="printonly"></div>
+<div class="actions"><button class="primary" id="copy" type="button">Copy worksheet</button><button id="reset" type="button">Reset</button></div>
+<div id="feedback" role="status" class="muted"></div>
+<textarea id="manual" rows="6" readonly hidden aria-label="Worksheet text to copy"></textarea>
+<p class="muted">Your entries stay in this tab. Copy or print them before leaving.</p>
+</aside></div>
+</main>
+<footer><p>Guide by <a href="https://heimdall.life/">Heimdall</a>, a tool for finding local businesses with no website listed on Google Maps. You can do every check here by hand.</p><a class="back" href="#top">Back to top ↑</a></footer>
+</div>
+<script>
+const get=id=>document.getElementById(id);
+const steps=Array.from(document.querySelectorAll('.step input'));
+const suggestions=[get('advice').textContent,
+'Skip the website pitch. If customers can already complete the task, record what works and move on.',
+'Send the owner the working link and suggest adding it to the listing. Check that it serves this branch first.',
+'Try the same task on a second device. If it fails again, share the exact step and the page where it happened.',
+'Ask the owner how customers currently order or book. A missing search result alone cannot confirm that a business has no site.',
+'Pause outreach. Look for a second source that confirms the branch and its contact details.'];
+const today=()=>new Date().toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+function update(){
+ const total=steps.filter(e=>e.checked).length;
+ get('count').textContent=total+' of '+steps.length;
+ document.querySelector('progress').value=total;
+ get('advice').textContent=suggestions[get('result').selectedIndex];
+ get('feedback').textContent='';
+ get('manual').hidden=true;
+ get('manual').value='';
+ get('shopPrint').textContent=get('shop').value+' · '+today();
+ get('notesPrint').textContent=get('notes').value;
+ get('resultPrint').textContent=get('result').selectedOptions[0].textContent;
+}
+function summary(){
+ return ['Local website check · '+today(),'Business: '+get('shop').value,...steps.map(e=>(e.checked?'[x] ':'[ ] ')+e.closest('label').querySelector('strong').textContent),'Finding: '+get('resultPrint').textContent,'Evidence: '+get('notes').value,'Next step: '+get('advice').textContent].join('\n');
+}
+document.querySelectorAll('input, select, #notes').forEach(e=>e.addEventListener('input',update));
+get('result').addEventListener('change',update);
+get('copy').addEventListener('click',async()=>{
+ const text=summary();
+ try{await navigator.clipboard.writeText(text);get('feedback').textContent='Worksheet copied.'}
+ catch{const m=get('manual');m.hidden=false;m.value=text;m.focus();m.select();get('feedback').textContent='Select and copy the text below.'}
+});
+get('reset').addEventListener('click',()=>{
+ if((get('shop').value||get('notes').value||get('result').selectedIndex||steps.some(e=>e.checked))&&!confirm('Clear the worksheet and all five checks?'))return;
+ get('shop').value=get('notes').value='';get('result').selectedIndex=0;
+ steps.forEach(e=>e.checked=false);update();get('feedback').textContent='Worksheet cleared.';
+});
+window.addEventListener('beforeprint',update);
+get('print').addEventListener('click',()=>window.print());
+update();
+</script>
+</body>
+</html>
